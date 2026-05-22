@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="top-bar">
+    <h1>✨ Glow Notes</h1>
+
+    <button onclick="toggleDarkMode()" id="darkBtn">
+        🌙 Dark Mode
+    </button>
+    <select onchange="changeTheme(this.value)" id="themeSelector">
+
+    <option value="default">🌸 Pink</option>
+
+    <option value="blue">💙 Blue</option>
+
+    <option value="purple">💜 Purple</option>
+
+    <option value="dark">🖤 Dark</option>
+
+</select>
+</div>
+
+        <div class="note-input">
+
+            <textarea id="noteText" placeholder="Write your note here..."></textarea>
+
+            <button onclick="addNote()">Add Note</button>
+
+        </div>
+<input 
+    type="text" 
+    id="searchInput" 
+    placeholder="🔍 Search notes..."
+    onkeyup="searchNotes()"
+>
+        <div id="notesContainer"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
